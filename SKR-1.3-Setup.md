@@ -28,4 +28,4 @@ Need to tell platform that we are using an LPC1768.. in `platform.ini` change `d
 default_envs = LPC1768
 ```
 
-
+Should now be able to build. Hit right arrow icon in bottom left bar. That will compile and upload to board. Check SD card, should see new file. Unplug, wait a few seconds, then replug, should see new file disappear and `FIRMWARE.CUR` should have new modified on date.
