@@ -1,1 +1,1 @@
-Basic setup: https://github.com/nicpottier/Marlin/wiki/SKR-1.3-Setup
+[Initial-Setup] - Lets build latest Marlin and get on our board but with no options.
