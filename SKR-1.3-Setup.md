@@ -2,6 +2,8 @@
 
 Reference: https://www.youtube.com/watch?v=ubneO0Wc55s
 
+Diffs: https://github.com/nicpottier/Marlin/commit/85e65b8f7c34120b18698add2caa6445d0350acf
+
 ## Define SKR as the motherboard
 
 In `src/core/Configuration.h` change line starting with `#define MOTHERBOARD` (about line 134) to:
