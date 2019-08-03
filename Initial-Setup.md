@@ -33,3 +33,7 @@ default_envs = LPC1768
 ## Build and upload
 
 Should now be able to build and upload. Hit the right arrow icon in bottom left bar. That will compile and upload to board which may take a while. Check SD card, should see new file. Unplug, wait a few seconds, then replug, should see new file disappear and `FIRMWARE.CUR` should have new modified on date.
+
+## Test in Pronterface
+
+Open up pronterface and connect (test a few different points, on OS X was `/dev/tty.usbmodel..`. Should see it connect, try doing a `M115` to get a status of things. Congrats, you can build marlin!
